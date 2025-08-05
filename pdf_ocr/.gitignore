@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Config files
+api_key.json
+config.json
+
+# Output files
+*.txt
